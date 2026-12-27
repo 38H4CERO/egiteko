@@ -1,0 +1,7 @@
+[package]
+name = "egiteko"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+egiteko-core.workspace = true
